@@ -1,0 +1,64 @@
+.explore-page { padding-top: var(--navbar-height); min-height: 100vh; }
+
+.explore-toolbar {
+  position: sticky;
+  top: var(--navbar-height);
+  z-index: 100;
+  background: var(--bg-glass);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border-color);
+  padding: 12px 0;
+}
+
+.explore-toolbar-inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.explore-search-wrap {
+  position: relative;
+  flex-shrink: 0;
+}
+.explore-search-icon { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--text-muted); }
+.explore-search {
+  padding: 10px 16px 10px 38px;
+  background: var(--bg-secondary);
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-full);
+  color: var(--text-primary);
+  font-size: 14px;
+  outline: none;
+  transition: var(--transition);
+  width: 220px;
+}
+.explore-search:focus { border-color: var(--color-primary); }
+
+.explore-cats { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; flex: 1; }
+.explore-cats::-webkit-scrollbar { display: none; }
+
+.explore-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+
+.active-btn { border-color: var(--color-primary) !important; color: var(--color-primary) !important; }
+
+.filter-panel { background: var(--bg-secondary); border-bottom: 1px solid var(--border-color); overflow: hidden; }
+.filter-panel-inner { display: flex; gap: 32px; padding: 20px 0; flex-wrap: wrap; }
+.filter-group { display: flex; flex-direction: column; gap: 8px; }
+.amenities-chips { display: flex; flex-wrap: wrap; gap: 6px; max-width: 500px; }
+.toggle-label { display: flex; align-items: center; gap: 8px; font-size: 14px; cursor: pointer; color: var(--text-secondary); }
+
+.explore-results { padding: 32px 0 80px; }
+.explore-results-header { margin-bottom: 20px; }
+.results-count { font-size: 14px; color: var(--text-muted); font-weight: 500; }
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 80px 20px;
+  text-align: center;
+  color: var(--text-muted);
+}
+.empty-state h3 { font-size: 20px; color: var(--text-primary); }

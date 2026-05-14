@@ -1,0 +1,50 @@
+# ─── Dependencies ───────────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ─── Environment Variables (NEVER commit these) ──────────────────────
+.env
+.env.local
+.env.*.local
+server/.env
+server/.env.local
+
+# ─── Build Outputs ───────────────────────────────────────────────────
+dist/
+build/
+client/dist/
+server/dist/
+
+# ─── Logs ─────────────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── OS Files ─────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+
+# ─── Editor ───────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# ─── Runtime ──────────────────────────────────────────────────────────
+*.pid
+*.seed
+*.pid.lock
+
+# ─── Testing ──────────────────────────────────────────────────────────
+coverage/
+.nyc_output/
+
+# ─── Uploads (local) ──────────────────────────────────────────────────
+uploads/
